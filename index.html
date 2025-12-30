@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Online Bookstore</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+    <h1>📚 BookStore</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+
+        <input type="text" id="search" placeholder="Search books...">
+
+        <!-- Cart Icon -->
+        <a href="cart.html" class="cart-link">
+            🛒 <span id="cart-count">0</span>
+        </a>
+
+        <a href="#" onclick="logout()">Logout</a>
+    </nav>
+</header>
+
+
+    <section id="home">
+        <h2>Available Books</h2>
+
+        <div class="book-list">
+
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/id/10521270-L.jpg" alt="The Great Adventure">
+                <h3>The Great Adventure</h3>
+                <p class="author">John Smith</p>
+                <p class="desc">An exciting journey of courage and discovery.</p>
+                <p class="price">$12.99</p>
+                <button onclick="addToCart('The Great Adventure', 12.99)">Add to Cart</button>
+            </div>
+
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/id/10958306-L.jpg" alt="Learning JavaScript">
+                <h3>Learning JavaScript</h3>
+                <p class="author">Sarah Lee</p>
+                <p class="desc">A beginner-friendly guide to modern JavaScript.</p>
+                <p class="price">$18.50</p>
+                <button onclick="addToCart('Learning JavaScript', 18.50)">Add to Cart</button>
+            </div>
+
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/id/11153256-L.jpg" alt="Mystery of the Night">
+                <h3>Mystery of the Night</h3>
+                <p class="author">Alan Poe</p>
+                <p class="desc">A thrilling mystery that keeps you guessing.</p>
+                <p class="price">$14.25</p>
+                <button onclick="addToCart('Mystery of the Night', 14.25)">Add to Cart</button>
+            </div>
+
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/id/10472261-L.jpg" alt="Web Design Basics">
+                <h3>Web Design Basics</h3>
+                <p class="author">Emily Clark</p>
+                <p class="desc">Learn HTML, CSS, and responsive design.</p>
+                <p class="price">$16.00</p>
+                <button onclick="addToCart('Web Design Basics', 16.00)">Add to Cart</button>
+            </div>
+
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/id/9871926-L.jpg" alt="Python for Beginners">
+                <h3>Python for Beginners</h3>
+                <p class="author">David Miller</p>
+                <p class="desc">Start programming with Python step by step.</p>
+                <p class="price">$20.99</p>
+                <button onclick="addToCart('Python for Beginners', 20.99)">Add to Cart</button>
+            </div>
+
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/id/8231856-L.jpg" alt="Mindset Mastery">
+                <h3>Mindset Mastery</h3>
+                <p class="author">Laura Brown</p>
+                <p class="desc">Develop habits for success and growth.</p>
+                <p class="price">$11.75</p>
+                <button onclick="addToCart('Mindset Mastery', 11.75)">Add to Cart</button>
+            </div>
+
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/id/10234567-L.jpg" alt="Data Structures Explained">
+                <h3>Data Structures Explained</h3>
+                <p class="author">Michael Johnson</p>
+                <p class="desc">Understand core data structures with clear examples.</p>
+                <p class="price">$22.40</p>
+                <button onclick="addToCart('Data Structures Explained', 22.40)">Add to Cart</button>
+            </div>
+
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/id/9982341-L.jpg" alt="The Art of Coding">
+                <h3>The Art of Coding</h3>
+                <p class="author">Rachel Adams</p>
+                <p class="desc">A creative approach to writing clean and efficient code.</p>
+                <p class="price">$19.99</p>
+                <button onclick="addToCart('The Art of Coding', 19.99)">Add to Cart</button>
+            </div>
+
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/id/9345621-L.jpg" alt="Secrets of Space">
+                <h3>Secrets of Space</h3>
+                <p class="author">Neil Carter</p>
+                <p class="desc">Explore galaxies, stars, and the mysteries of the universe.</p>
+                <p class="price">$15.60</p>
+                <button onclick="addToCart('Secrets of Space', 15.60)">Add to Cart</button>
+            </div>
+
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/id/8765432-L.jpg" alt="Digital Marketing 101">
+                <h3>Digital Marketing 101</h3>
+                <p class="author">Jessica Moore</p>
+                <p class="desc">Learn SEO, social media, and online branding basics.</p>
+                <p class="price">$17.80</p>
+                <button onclick="addToCart('Digital Marketing 101', 17.80)">Add to Cart</button>
+            </div>
+
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/id/8123456-L.jpg" alt="History Made Simple">
+                <h3>History Made Simple</h3>
+                <p class="author">Robert King</p>
+                <p class="desc">Major historical events explained in an easy way.</p>
+                <p class="price">$13.50</p>
+                <button onclick="addToCart('History Made Simple', 13.50)">Add to Cart</button>
+            </div>
+
+            <div class="book">
+                <img src="https://covers.openlibrary.org/b/id/7654321-L.jpg" alt="Creative Writing Guide">
+                <h3>Creative Writing Guide</h3>
+                <p class="author">Olivia Green</p>
+                <p class="desc">Improve storytelling, characters, and imagination.</p>
+                <p class="price">$14.90</p>
+                <button onclick="addToCart('Creative Writing Guide', 14.90)">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            We are an online bookstore dedicated to providing quality books
+            for learning, entertainment, and personal growth.
+        </p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>Email: guide@bookstore.com</p>
+        <p>Phone: +91-9898098765</p>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

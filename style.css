@@ -1,0 +1,126 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f4f4f4;
+}
+
+header {
+    background: #222;
+    color: white;
+    padding: 15px;
+}
+
+nav {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav input {
+    padding: 5px;
+}
+
+section {
+    padding: 20px;
+}
+
+.book-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.book {
+    background: white;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+.book h3 {
+    margin-top: 0;
+}
+
+.price {
+    font-weight: bold;
+}
+
+button {
+    padding: 8px;
+    background: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #555;
+}
+
+#cart-items li {
+    list-style: none;
+    background: white;
+    margin: 10px;
+    padding: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.book img {
+    width: 100%;
+    height: 260px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.author {
+    font-size: 0.9em;
+    color: #555;
+}
+
+.desc {
+    font-size: 0.9em;
+    color: #666;
+    margin: 8px 0;
+}
+
+.book {
+    transition: transform 0.2s;
+}
+
+.book:hover {
+    transform: scale(1.03);
+}
+.auth-body {
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.auth-box {
+    background: white;
+    padding: 20px;
+    width: 280px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 5px;
+}
+
+.auth-box input {
+    padding: 8px;
+}
+
+.auth-box button {
+    background: #333;
+    color: white;
+    border: none;
+    padding: 8px;
+}
+
